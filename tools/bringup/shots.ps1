@@ -9,6 +9,7 @@
 #   ./tools/bringup/shots.ps1 -At 12,30 -Seconds 60
 #
 # ponytail: PrintWindow, not a D3D capture. The window IS the output here.
+# Warning: real/VM desktop only. On a hidden desktop (--headless) PrintWindow reads the physical screen.
 param([string]$At = "60,120", [int]$Seconds = 180, [string]$Prefix = "t")
 $src = @'
 using System; using System.Drawing; using System.Runtime.InteropServices;
